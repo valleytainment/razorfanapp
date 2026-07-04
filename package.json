@@ -1,0 +1,13 @@
+{
+  "name": "elite-fan-control-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "electron": "electron .",
+    "electron:build": "npm run build --prefix frontend && electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.1"
+  }
+}
